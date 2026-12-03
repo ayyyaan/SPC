@@ -1,0 +1,18 @@
+/*
+Write a program to calculate the sum of the first n terms of the below series using for loop
+
+s = 1 + 2  + 3  + 4 + 5 + ………..
+*/
+
+#include <stdio.h>
+/* Include other headers as needed */
+int main()
+{
+    int n = 0;
+    scanf("%d", &n);
+    for(int i = 1; i<=n; i++){
+        i++;
+    }
+    printf("%d", n);
+    return 0;
+}
